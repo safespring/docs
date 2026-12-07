@@ -42,18 +42,17 @@ in service URLs, credentials, and configuration:
 
 * *osl2* is in the Oslo region.
 * *sto1* and *sto2* are separate sites in the Stockholm region.
-* *dco1* is in Kalix.
 
-| Service | osl2 | sto1 | sto2 | dco1 |
-|:--------|:----:|:----:|:----:|:----:|
-| Safespring Compute | Yes | Yes | Yes | — |
-| Safespring Storage, standard tier | Yes | Yes | Yes | — |
-| Safespring Storage, archive tier | — | — | Yes | — |
-| Safespring Backup — data storage | — | — | Yes | Yes |
-| Safespring Kubernetes Engine | Yes | — | Yes | — |
+| Service | osl2 | sto1 | sto2 |
+|:--------|:----:|:----:|:----:|
+| Safespring Compute | Yes | Yes | Yes |
+| Safespring Storage, standard tier | Yes | Yes | Yes |
+| Safespring Storage, archive tier | — | — | Yes |
+| Safespring Backup — data storage | — | — | Yes |
+| Safespring Kubernetes Engine | Yes | — | Yes |
 
 Safespring Backup can back up workloads in all Safespring datacenters. Backup
-data is physically stored in STO2 or DCO1 (Kalix).
+data is physically stored in STO2.
 
 ## Roadmap
 
