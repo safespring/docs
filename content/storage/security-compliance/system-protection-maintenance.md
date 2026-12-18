@@ -33,7 +33,7 @@ Each site has it's own private SSH keypair and GPG key. Those are used for autom
 
 ## 1.4 Cryptography
 
-Cryptographic controls for the Compute service are divided into the following categories: in transit, at rest and material used for authentication and key management.
+Cryptographic controls for the Storage service are divided into the following categories: in transit, at rest and material used for authentication and key management.
 
 ### 1.4.1 Information in Transit
 
@@ -56,7 +56,7 @@ Customers are responsible for encrypting their data before uploading it. This ca
 
 #### Disk level encryption
 
-customer data stored on disk is protected using full disk encryption with dm-crypt. Encryption keys are stored in the Ceph monitor database.
+Customer data stored on disk is protected using full disk encryption implemented by LUKS2, with AES-256 encryption. Encryption keys are stored in the Ceph monitor database.
 
 ### 1.4.3 Authentication and Key Management
 

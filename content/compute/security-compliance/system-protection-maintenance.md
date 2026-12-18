@@ -47,7 +47,7 @@ The explicit configs are stored in the Safespring internal repository/path: `ans
 
 ### 1.4.2 Information at Rest
 
-Openstack databases are encrypted using full disk encryption implemented by LUKS, with AES-256 encryption.
+Openstack databases and all customer data on block storage are encrypted using full disk encryption implemented by LUKS2, with AES-256 encryption.
 
 Database, API, and other credentials are encrypted using a SOPS keyring that can only be accessed by authorized personnel. During runtime these values get stored on disk with restricted permissions(chmod 600 or 700).
 

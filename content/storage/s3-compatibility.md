@@ -11,7 +11,7 @@ The following AWS S3 features are **not available** in Safespring S3:
 | Static Website Hosting | Returns `405 MethodNotAllowed` |
 | Bucket Access Logging | Returns `405 MethodNotAllowed` |
 | Bucket Ownership Controls | Returns `InvalidArgument` |
-| Server-Side Encryption (SSE-S3, SSE-KMS) | Not supported. These are AWS-specific key management integrations. SSE with Ceph's built-in key management and SSE-C (customer-provided keys) are supported. Safespring also provides encryption at rest using dm-crypt at the disk level |
+| Server-Side Encryption (SSE-S3, SSE-KMS) | Not supported. These are AWS-specific key management integrations. SSE with Ceph's built-in key management and SSE-C (customer-provided keys) are supported. Safespring also provides encryption at rest using LUKS2 at the disk level |
 | Event Notifications (SNS/SQS/Lambda) | Returns `InvalidArgument` |
 | CloudFront / CDN integration | AWS-specific service |
 | S3 Transfer Acceleration | AWS-specific service |
