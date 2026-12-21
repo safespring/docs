@@ -29,7 +29,7 @@ Ansible roles and default settings are captured in the `ansible/roles` internal 
 
 Sensitive values and credentials are stored inside the `seter` repository, they are encrypted using a SOPS keyring. The SOPS keyring itself is protected by GPG keys from compute team members, the GPG keys are backed by yubikeys. When credentials for a component are missing, the component will fail at deployment. This ensures possible default credentials set in the roles are always overwritten.
 
-Each site has it's own private SSH keypair and GPG key. Those are used for automating deployments and configuration changes. The site keys are rotated regularly.
+Each site has its own private SSH keypair and GPG key. Those are used for automating deployments and configuration changes. The site keys are rotated regularly.
 
 ## 1.4 Cryptography
 
