@@ -46,7 +46,7 @@ in service URLs, credentials, and configuration:
 | Service | osl2 | sto1 | sto2 |
 |:--------|:----:|:----:|:----:|
 | Safespring Compute | Yes | Yes | Yes |
-| Safespring Storage, standard tier | Yes | Yes | Yes |
+| Safespring Storage, standard tier | Yes | Yes | - |
 | Safespring Storage, archive tier | — | — | Yes |
 | Safespring Backup — data storage | — | — | Yes |
 | Safespring Kubernetes Engine | Yes | — | Yes |
