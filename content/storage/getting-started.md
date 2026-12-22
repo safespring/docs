@@ -101,7 +101,7 @@ Archive tier service endpoints
 
 Legacy Archive tier service endpoint
 
-- - STO2 (Swedish secondary site) - `https://s3.sto2.safedc.net`
+- STO2 (Swedish secondary site) - `https://s3.sto2.safedc.net`
 
 Use the endpoint provided to you during onboarding. The archive endpoints use the same access key and secret key as the standard tier.
 
