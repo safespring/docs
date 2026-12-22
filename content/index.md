@@ -46,15 +46,13 @@ in service URLs, credentials, and configuration:
 | Service | osl2 | sto1 | sto2 |
 |:--------|:----:|:----:|:----:|
 | Safespring Compute | Yes | Yes | Yes |
-| Safespring Storage, standard tier | Yes | Yes | End of Sale |
+| Safespring Storage, standard tier | Yes | Yes | - |
 | Safespring Storage, archive tier | — | — | Yes |
 | Safespring Backup — data storage | — | — | Yes |
 | Safespring Kubernetes Engine | Yes | — | Yes |
 
 Safespring Backup can back up workloads in all Safespring datacenters. Backup
 data is physically stored in STO2.
-
-Safespring Storage (Standard tier) in STO2 is not available for new customers
 
 ## Roadmap
 
