@@ -42,12 +42,11 @@ in service URLs, credentials, and configuration:
 
 * *osl2* is in the Oslo region.
 * *sto1* and *sto2* are separate sites in the Stockholm region.
-* *EoS* End of Sale
 
 | Service | osl2 | sto1 | sto2 |
 |:--------|:----:|:----:|:----:|
 | Safespring Compute | Yes | Yes | Yes |
-| Safespring Storage, standard tier | Yes | Yes | EoS |
+| Safespring Storage, standard tier | Yes | Yes | End of Sale |
 | Safespring Storage, archive tier | — | — | Yes |
 | Safespring Backup — data storage | — | — | Yes |
 | Safespring Kubernetes Engine | Yes | — | Yes |
